@@ -1,0 +1,23 @@
+{
+  "name": "sui-nft-project",
+  "version": "1.0.0",
+  "description": "A complete NFT project built on Sui blockchain with Move smart contracts and React frontend",
+  "keywords": ["sui", "nft", "blockchain", "move", "react", "web3"],
+  "author": "Krishnav1237",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Krishnav1237/nft-workshop.git"
+  },
+  "scripts": {
+    "install-all": "cd frontend && npm install --legacy-peer-deps",
+    "dev": "cd frontend && npm run dev",
+    "build": "cd frontend && npm run build",
+    "test-contract": "cd my_nft/my_nft && sui move test",
+    "build-contract": "cd my_nft/my_nft && sui move build",
+    "deploy-contract": "cd my_nft/my_nft && sui client publish --gas-budget 100000000"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
